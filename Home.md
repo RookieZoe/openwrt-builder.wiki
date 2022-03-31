@@ -3,20 +3,20 @@
 
 ### 本 repo build 的 openwrt 固件版本区别如下:
 
-| app | x86_64-samba4 | x86_64 | aarch64 |
+| app | x86_64 | aarch64 | x86_64-samba4 |
 | -: | :- | :- | :- |
 | luci-app-adguardhome | ✅ | ✅ | ✅ |
-| luci-app-amlogic | - | - | ✅ |
+| luci-app-amlogic | - | ✅ | - |
 | luci-app-arpbind | ✅ | ✅ | ✅ |
-| luci-app-diskman | ✅ | - | - |
+| luci-app-diskman | - | - | ✅ |
 | luci-app-fileassistant | ✅ | ✅ | ✅ |
 | luci-app-firewall | ✅ | ✅ | ✅ |
-| luci-app-hd-idle | ✅ | - | - |
+| luci-app-hd-idle | - | - | ✅ |
 | luci-app-netdata | ✅ | ✅ | ✅ |
 | luci-app-opkg | ✅ | ✅ | ✅ |
 | luci-app-passwall | ✅ | ✅ | ✅ |
 | luci-app-ramfree | ✅ | ✅ | ✅ |
-| luci-app-samba4 | ✅ | - | - |
+| luci-app-samba4 | - | - | ✅ |
 | luci-app-smartdns | ✅ | ✅ | ✅ |
 | luci-app-ttyd | ✅ | ✅ | ✅ |
 | luci-app-turboacc | ✅ | ✅ | ✅ |
@@ -25,13 +25,18 @@
 
 另外所有固件都包含了：
 
-> * bash
-> * bird2 bird2c
-> * iperf3
-> * keepalived
-> * ssh sshd
-> * tar
-> * vim
+| package | x86_64 | aarch64 | x86_64-samba4 |
+| -: | :- | :- | :- |
+| bash | ✅ | ✅ | ✅ |
+| bird2 | ✅ | ✅ | ✅ |
+| bird2c | ✅ | ✅ | ✅ |
+| iperf3 | ✅ | ✅ | ✅ |
+| keepalived | ✅ | ✅ | ✅ |
+| shadow-all | - | - | ✅ |
+| ssh | ✅ | ✅ | ✅ |
+| sshd | ✅ | ✅ | ✅ |
+| tar | ✅ | ✅ | ✅ |
+| vim | ✅ | ✅ | ✅ |
 
 ### Release 附件说明:
 
