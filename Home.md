@@ -1,5 +1,5 @@
 默认 ip: 192.168.1.1
-默认用户 root, 没有密码（n1 的固件密码需要接显示器使用 passwd 重置）
+默认用户 root, 没有密码（n1 以及 s905x3 设备的固件密码是: password）
 
 ### 本 repo build 的 openwrt 固件版本区别如下:
 
