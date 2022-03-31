@@ -3,6 +3,8 @@
 
 ### 本 repo build 的 openwrt 固件版本区别如下:
 
+luci-apps：
+
 | app | x86_64 | aarch64 | x86_64-samba4 |
 | -: | :- | :- | :- |
 | luci-app-adguardhome | ✅ | ✅ | ✅ |
@@ -23,7 +25,7 @@
 | luci-app-vlmcsd | ✅ | ✅ | ✅ |
 | luci-app-zerotier | ✅ | ✅ | ✅ |
 
-另外所有固件都包含了：
+其他软件包：
 
 | package | x86_64 | aarch64 | x86_64-samba4 |
 | -: | :- | :- | :- |
