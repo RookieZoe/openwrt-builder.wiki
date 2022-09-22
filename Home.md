@@ -1,5 +1,14 @@
-默认 ip: 192.168.1.1
+默认 ip: 首次安装启动会使用 DHCP 获取 ip，请自行根据网络环境获取。
 默认用户 root, 没有密码（n1 以及 s905x3 设备的固件密码是: password）
+
+PS：使用 Release v22.09.22 之前的固件安装的系统，再使用 img.gz 包更新系统之前，请到 ttyd 中运行以下命令，以锁死网络配置：
+
+```
+uci set network.lan._set_done='1'
+uci commit network
+uci set dhcp._set_done='1'
+uci commit dhcp
+```
 
 ### 本 repo build 的 openwrt 固件版本区别如下:
 
