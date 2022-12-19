@@ -59,8 +59,8 @@ luci-apps：
 | -: | :- |
 | openwrt-armvirt-64-default-rootfs.tar.gz | aarch64 rootfs |
 | openwrt-armvirt-64-default_packages.tar.gz | aarch64 ipk packages |
-| openwrt-x86-64-generic-squashfs-combined.img.gz | x64 img 固件，可用于系统安装、升级 |
-| openwrt-x86-64-generic-squashfs-combined_samba4.img.gz | x64 img 固件(包含 samba4)，可用于系统安装、升级 |
+| openwrt-x86-64-generic-squashfs-combined-efi.img.gz | x64 img 固件，可用于系统安装、升级 |
+| openwrt-x86-64-generic-squashfs-combined-efi_samba4.img.gz | x64 img 固件(包含 samba4)，可用于系统安装、升级 |
 | openwrt-x86-64-generic_packages.tar.gz | x64 ipk packages |
 | openwrt-x86-64-generic_packages_samba4.tar.gz | x64 ipk packages (包含 samba4) |
 | openwrt_s905d_n1_v*_k*-flippy-*.img.gz | n1 img 固件 |
