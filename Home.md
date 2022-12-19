@@ -12,6 +12,10 @@ uci commit dhcp
 
 ### 本 repo build 的 openwrt 固件版本区别如下:
 
+| SourceCode | x86_64 | aarch64 | x86_64-samba4 |
+| -: | :- | :- | :- |
+| https://github.com/Lienol/openwrt | @master | @master | @21.02 |
+
 luci-apps：
 
 | app | x86_64 | aarch64 | x86_64-samba4 |
